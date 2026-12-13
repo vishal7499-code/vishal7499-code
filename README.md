@@ -40,7 +40,7 @@ I build full-stack web applications with **React.js, Node.js, Express.js and Mon
 |---|---|---|
 | [**ACME Portal**](https://github.com/vishal7499-code/acme-portal-demo) · [Live](https://acme-portal-silk.vercel.app) | Live institute management system: public website plus student, faculty and admin portals with role-based access, approvals, fees & receipts, attendance and timed online tests | React, Node.js, Express, MongoDB, JWT |
 | [**Sigma GPT**](https://github.com/vishal7499-code/sigma-gpt) | Full-stack ChatGPT-style AI chat app with conversations saved in MongoDB | React, Node.js, Express, MongoDB, Gemini API |
-| [**Vacation Rental Platform**](https://github.com/vishal7499-code/vacation-rental-platform) | Airbnb-style app with property listings, bookings, reviews and JWT authentication | React, Node.js, Express, MongoDB, JWT |
+| [**Vacation Rental Platform**](https://github.com/vishal7499-code/vacation-rental-platform) | Airbnb-style app with listings, image uploads and reviews, session login with Passport.js and MVC architecture | Node.js, Express, MongoDB, EJS, Passport.js |
 | [**Stock Trading Platform**](https://github.com/vishal7499-code/stock-trading-platform) | Zerodha-style app with portfolio tracking, transactions, REST APIs and a React dashboard | React, Node.js, Express, MongoDB |
 
 ---
